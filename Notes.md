@@ -7,5 +7,6 @@
 
 - Do not delete version tags from your repo. If you find a bug or a security issue with a version, release a new version. If people depend on a version that you have deleted, their builds may fail. Similarly, once you release a version, do not change or overwrite it. 
     - See in [module mirror and checksum database](https://blog.golang.org/module-mirror-launch)
-
+- 
+    - See in https://proxy.golang.org/
 
