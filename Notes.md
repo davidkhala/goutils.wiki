@@ -14,3 +14,6 @@
 ### Customize your go module provider server
 - The environment variable `GOPROXY` controls which servers are used. The default value is: https://proxy.golang.org,direct
 - The environment variables GOPRIVATE and GONOPROXY control which modules are fetched from proxies.
+
+### Not to export module used only in test code
+Note that Go 1.17 adds support for [module graph pruning](https://go.dev/ref/mod#graph-pruning): if your module specifies go 1.17 or higher and a consumer of your module does not use your test dependency in their own module, they will not need to download the source code or go.mod file for that dependency. (And once https://golang.org/issue/44435 is implemented, when they run go mod download it will not download the irrelevant dependency either.)
