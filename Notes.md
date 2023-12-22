@@ -18,3 +18,8 @@
 - To tag a release version for a module within a subdirectory of a repository, add the subdirectory as a prefix of the tag, like `svc1/v0.1.0`.
 ### Not to export module used only in test code
 Note that Go 1.17 adds support for [module graph pruning](https://go.dev/ref/mod#graph-pruning): if your module specifies go 1.17 or higher and a consumer of your module does not use your test dependency in their own module, they will not need to download the source code or go.mod file for that dependency. (And once https://golang.org/issue/44435 is implemented, when they run go mod download it will not download the irrelevant dependency either.)
+
+### package version not found
+Q: I committed a new change (or released a new version) to a repository, why isn't it showing up when I run go get -u or go list -m --versions?
+> In order to improve our services' caching and serving latencies, new versions may not show up right away. If you want new code to be immediately available in the mirror, then first make sure there is a semantically versioned tag for this revision in the underlying source repository. Then explicitly request that version via go get module@version. The new version should be available within one minute. Note that if someone requested the version before the tag was pushed, it may take up to 30 minutes for the mirror's cache to expire and fresh data about the version to become available. 
+- If the version is still not available after 30 minutes, please [file an issue](https://golang.org/issue/new?title=proxy.golang.org%3A+).
