@@ -1,5 +1,5 @@
 formerly known as **vgo**
-# usage
+# usage and cli man
 ## Initialize
 `go mod init`  
 
