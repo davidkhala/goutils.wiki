@@ -1,5 +1,5 @@
-# go module
 formerly known as **vgo**
+# usage
 ## Initialize
 `go mod init`  
 
@@ -17,6 +17,7 @@ It is always good practice to run go mod tidy before committing `go.mod` file to
 ## Install vendor
 `go mod vendor`
 
+# go module 
 
 ## Pull: go command's download
 3 services operated by the Go team at Google.
