@@ -28,3 +28,7 @@ respectively.
 The go command's download behavior may be configured using GOPROXY, GOSUMDB,
 GOPRIVATE, and other environment variables. See 'go help environment'
 and https://golang.org/ref/mod#private-module-privacy for more information.
+
+## Publish
+For version below v2(v0 and v1): https://go.dev/blog/publishing-go-modules
+For version v2 and beyond: https://go.dev/blog/v2-go-modules
