@@ -6,6 +6,12 @@ formerly known as **vgo**
 - creates a new `go.mod` file and automatically imports dependencies from Godeps.json, Gopkg.lock and etc.
 
 **see '[go help modules](./vgo_man.md)'**
+## Update package
+To update all 
+```bash
+go get -u
+go mod tidy
+```
 
 ## Prune
 `go mod tidy`
@@ -17,7 +23,7 @@ It is always good practice to run go mod tidy before committing `go.mod` file to
 ## Install vendor
 `go mod vendor`
 
-# go module 
+# The design
 
 ## Pull: go command's download
 3 services operated by the Go team at Google.
