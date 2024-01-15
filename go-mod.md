@@ -47,6 +47,7 @@ For version v2 and beyond: https://go.dev/blog/v2-go-modules
 - git tag `1.4.1` is not recognizable for `go mod`, use `v1.4.1` instead
 - Do not delete version tags from your repo. If you find a bug or a security issue with a version, release a new version. If people depend on a version that you have deleted, their builds may fail. Similarly, once you release a version, do not change or overwrite it. 
     - See in [module mirror and checksum database](https://blog.golang.org/module-mirror-launch)
+- [import compatibility rule](https://research.swtch.com/vgo-import): If an old package and a new package have the same import path, the new package must be backwards compatible with the old package.
 
 ### Publish independant subdirectory
 - To tag a release version for a module within a subdirectory of a repository, add the subdirectory as a prefix of the tag, like `svc1/v0.1.0`.
